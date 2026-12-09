@@ -909,10 +909,11 @@ std::vector<patch> kernelpatchfinder64_base::get_always_get_task_allow_patch(){
 
     patchfinder64::loc_t get_task_allow_str = findstr("get-task-allow", true);
     debug("get_task_allow_str=0x%016llx",get_task_allow_str);
-    patchfinder64::loc_t get_task_allow_str_ref = -1;
+    patchfinder64::loc_t get_task_allow_str_ref = -4;
 
     while (true) {
-        get_task_allow_str_ref = find_literal_ref(get_task_allow_str, 0, get_task_allow_str_ref + 1);
+        get_task_allow_str_ref = find_literal_ref(get_task_allow_str, 0, get_task_allow_str_ref + 4);
+        assure(get_task_allow_str_ref);
         debug("get_task_allow_str_ref=0x%016llx",get_task_allow_str_ref);
         patchfinder64::loc_t thisbof = find_bof(get_task_allow_str_ref);
         if (thisbof == bof) break;
