@@ -37,6 +37,8 @@
 		2A6927F12A4D7DC100D40454 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A6927F02A4D7DC100D40454 /* main.cpp */; };
 		2A76ED8C2A5C0AD30074B9E4 /* ibootpatchfinder32_iOS4.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A76ED8A2A5C0AD30074B9E4 /* ibootpatchfinder32_iOS4.cpp */; };
 		2A81B6DD2F682FD200FB9DE5 /* kernelpatchfinder32_iOS4.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A81B6DC2F682FD200FB9DE5 /* kernelpatchfinder32_iOS4.cpp */; };
+		2A82A2D430B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A82A2D330B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp */; };
+		2A82A2D530B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A82A2D330B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp */; };
 		2A87EAFD2EC3818E00029C7F /* kernelpatchfinder64_iOS26.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A87EAFC2EC3818E00029C7F /* kernelpatchfinder64_iOS26.cpp */; };
 		2A87EAFE2EC3818E00029C7F /* kernelpatchfinder64_iOS26.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A87EAFC2EC3818E00029C7F /* kernelpatchfinder64_iOS26.cpp */; };
 		2A8F6DFD2A56D56E006CDDEC /* kernelpatchfinder32_iOS5.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A8F6DFB2A56D56E006CDDEC /* kernelpatchfinder32_iOS5.cpp */; };
@@ -49,6 +51,8 @@
 		2A9774662A9F952F0056425C /* ibootpatchfinder32_iOS9.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A9774642A9F952F0056425C /* ibootpatchfinder32_iOS9.cpp */; };
 		2AA306662A4328AB00061919 /* ibootpatchfinder64_iOS17.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2AA306642A4328AB00061919 /* ibootpatchfinder64_iOS17.cpp */; };
 		2ADD4778296D4D0400ECE735 /* ibootpatchfinder32_iOS5.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2ADD4776296D4D0400ECE735 /* ibootpatchfinder32_iOS5.cpp */; };
+		2AEB06CF30BD236600480901 /* kernelpatchfinder64_iOS11.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2AEB06CE30BD236600480901 /* kernelpatchfinder64_iOS11.cpp */; };
+		2AEB06D030BD236600480901 /* kernelpatchfinder64_iOS11.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2AEB06CE30BD236600480901 /* kernelpatchfinder64_iOS11.cpp */; };
 		872D0CE42A6E5B2E000CEE15 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 872D0CE32A6E5B2E000CEE15 /* main.cpp */; };
 		872D0CE82A6E5D0B000CEE15 /* libgeneral.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8738E87E26945ECC00C03872 /* libgeneral.0.dylib */; };
 		872D0CE92A6E5D0B000CEE15 /* libgeneral.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 8738E87E26945ECC00C03872 /* libgeneral.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
@@ -219,6 +223,8 @@
 		2A76ED8B2A5C0AD30074B9E4 /* ibootpatchfinder32_iOS4.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ibootpatchfinder32_iOS4.hpp; sourceTree = "<group>"; };
 		2A81B6DB2F682FD200FB9DE5 /* kernelpatchfinder32_iOS4.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = kernelpatchfinder32_iOS4.hpp; sourceTree = "<group>"; };
 		2A81B6DC2F682FD200FB9DE5 /* kernelpatchfinder32_iOS4.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = kernelpatchfinder32_iOS4.cpp; sourceTree = "<group>"; };
+		2A82A2D230B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = kernelpatchfinder64_iOS10.hpp; sourceTree = "<group>"; };
+		2A82A2D330B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = kernelpatchfinder64_iOS10.cpp; sourceTree = "<group>"; };
 		2A87EAFB2EC3818E00029C7F /* kernelpatchfinder64_iOS26.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = kernelpatchfinder64_iOS26.hpp; sourceTree = "<group>"; };
 		2A87EAFC2EC3818E00029C7F /* kernelpatchfinder64_iOS26.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = kernelpatchfinder64_iOS26.cpp; sourceTree = "<group>"; };
 		2A8F6DFB2A56D56E006CDDEC /* kernelpatchfinder32_iOS5.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = kernelpatchfinder32_iOS5.cpp; sourceTree = "<group>"; };
@@ -237,6 +243,8 @@
 		2AA306652A4328AB00061919 /* ibootpatchfinder64_iOS17.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ibootpatchfinder64_iOS17.hpp; sourceTree = "<group>"; };
 		2ADD4776296D4D0400ECE735 /* ibootpatchfinder32_iOS5.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ibootpatchfinder32_iOS5.cpp; sourceTree = "<group>"; };
 		2ADD4777296D4D0400ECE735 /* ibootpatchfinder32_iOS5.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ibootpatchfinder32_iOS5.hpp; sourceTree = "<group>"; };
+		2AEB06CD30BD236600480901 /* kernelpatchfinder64_iOS11.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = kernelpatchfinder64_iOS11.hpp; sourceTree = "<group>"; };
+		2AEB06CE30BD236600480901 /* kernelpatchfinder64_iOS11.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = kernelpatchfinder64_iOS11.cpp; sourceTree = "<group>"; };
 		872D0CE12A6E5B2E000CEE15 /* offsetexporter */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = offsetexporter; sourceTree = BUILT_PRODUCTS_DIR; };
 		872D0CE32A6E5B2E000CEE15 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
 		872D0CEB2A6E5E65000CEE15 /* reflector_kernelpatchfinder.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = reflector_kernelpatchfinder.cpp; sourceTree = "<group>"; };
@@ -560,6 +568,10 @@
 				2A0D862C2BF4FABC00CE4FA7 /* kernelpatchfinder64_iOS8.cpp */,
 				87F0A57526A5BD950090C657 /* kernelpatchfinder64_iOS9.hpp */,
 				8738E8FC2695981A00C03872 /* kernelpatchfinder64_iOS9.cpp */,
+				2A82A2D230B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.hpp */,
+				2A82A2D330B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp */,
+				2AEB06CD30BD236600480901 /* kernelpatchfinder64_iOS11.hpp */,
+				2AEB06CE30BD236600480901 /* kernelpatchfinder64_iOS11.cpp */,
 				87F0A57426A5BD950090C657 /* kernelpatchfinder64_iOS12.hpp */,
 				8738E8F92695981A00C03872 /* kernelpatchfinder64_iOS12.cpp */,
 				87F0A57726A5BD950090C657 /* kernelpatchfinder64_iOS13.hpp */,
@@ -731,6 +743,7 @@
 				872D0CF82A6E5FCC000CEE15 /* machopatchfinder64.cpp in Sources */,
 				872D0CEE2A6E5FB7000CEE15 /* kernelpatchfinder.cpp in Sources */,
 				872D0CED2A6E5E65000CEE15 /* reflector_kernelpatchfinder.cpp in Sources */,
+				2AEB06CF30BD236600480901 /* kernelpatchfinder64_iOS11.cpp in Sources */,
 				872D0CF62A6E5FC0000CEE15 /* kernelpatchfinder64_iOS9.cpp in Sources */,
 				872D0CF42A6E5FC0000CEE15 /* kernelpatchfinder64_iOS16.cpp in Sources */,
 				2A92380E30A030E400E44FF0 /* elfpatchfinder32.cpp in Sources */,
@@ -741,6 +754,7 @@
 				872D0CF52A6E5FC0000CEE15 /* kernelpatchfinder64.cpp in Sources */,
 				872D0CEF2A6E5FC0000CEE15 /* kernelpatchfinder64_iOS12.cpp in Sources */,
 				872D0CFA2A6E5FCC000CEE15 /* StableHash.cpp in Sources */,
+				2A82A2D530B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp in Sources */,
 				872D0CF92A6E5FCC000CEE15 /* patch.cpp in Sources */,
 				2A1B262E3007471F00CBBC2F /* kernelpatchfinder64_iOS18.cpp in Sources */,
 				872D0CE42A6E5B2E000CEE15 /* main.cpp in Sources */,
@@ -756,6 +770,7 @@
 				2A65AC1F2EBB89630025CD70 /* ibootpatchfinder64_iOS26.cpp in Sources */,
 				8738E91426959AEE00C03872 /* ibootpatchfinder32_base.cpp in Sources */,
 				2A54D36C2C98401F00C3CAF1 /* ibootpatchfinder32_iOS3.cpp in Sources */,
+				2A82A2D430B7D25C00BFE0B3 /* kernelpatchfinder64_iOS10.cpp in Sources */,
 				2A0D862E2BF4FABC00CE4FA7 /* kernelpatchfinder64_iOS8.cpp in Sources */,
 				8738E88626945EE500C03872 /* patchfinder32.cpp in Sources */,
 				2A9207A7307DA81200B08BF1 /* txmpatchfinder64_base.cpp in Sources */,
@@ -812,6 +827,7 @@
 				87C7D5702850ED50001CE584 /* kernelpatchfinder64_iOS16.cpp in Sources */,
 				2A8F6DFD2A56D56E006CDDEC /* kernelpatchfinder32_iOS5.cpp in Sources */,
 				8738E86626945C6F00C03872 /* main.cpp in Sources */,
+				2AEB06D030BD236600480901 /* kernelpatchfinder64_iOS11.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -449,3 +449,7 @@ std::vector<patch> kernelpatchfinder::get_sandbox_label_update_execve_patch(){
 std::vector<patch> kernelpatchfinder::get_proc_enforce_disable_patch(){
     FAIL_UNIMPLEMENTED;
 }
+
+std::vector<patch> kernelpatchfinder::get_AOP_fw_signature_patch(){
+    FAIL_UNIMPLEMENTED;
+}

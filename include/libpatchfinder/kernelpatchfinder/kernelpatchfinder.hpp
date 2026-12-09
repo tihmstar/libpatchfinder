@@ -229,6 +229,11 @@ namespace tihmstar {
             virtual std::vector<patch> get_sandbox_label_update_execve_patch();
 
             virtual std::vector<patch> get_proc_enforce_disable_patch();
+
+            /*
+                iPhone8,2 (and newer?) iOS 10, fix panic("AppleSPUFirmwareService: invalid AOP firmware")
+             */
+            virtual std::vector<patch> get_AOP_fw_signature_patch();
         };
     };
 };

@@ -188,6 +188,18 @@ std::vector<patch> ibootpatchfinder64_iOS26::get_force_septype_local_patch(){
         debug("ploc=0x%016llx",ploc);
         pushINSN(insn::new_general_adr(ploc+4*0, filesizestr, 0));
         pushINSN(insn::new_immediate_bl(ploc+4*1, env_get_uint));
+        if (iter2().subtype() != insn::st_immediate) {
+            /*
+                AppleTV6,2 iOS 26.4
+                fs_load_file is a proxy, but only because of compiler outlining
+                 0x0000000180101778         mov        x0, x20
+                 0x000000018010177c         mov        x1, x19
+                 0x0000000180101780         b          sub_180107628
+                the imm we are looking for is right before this call
+             */
+            iter2 = fs_load_file;
+            --iter2;
+        }
         pushINSN(insn::new_immediate_str_unsigned(ploc+4*2, iter2().imm(), iter2().rn(), 0));
         pushINSN(insn::new_immediate_movz(ploc+4*3, 0, 0, 0));
 

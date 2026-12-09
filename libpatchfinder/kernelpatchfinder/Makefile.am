@@ -19,6 +19,8 @@ libpatchfinder_kernelpatchfinder64_la_SOURCES =	kernelpatchfinder64.cpp \
                                                 kernelpatchfinder64_base.cpp \
                                                 kernelpatchfinder64_iOS8.cpp \
                                                 kernelpatchfinder64_iOS9.cpp \
+                                                kernelpatchfinder64_iOS10.cpp \
+                                                kernelpatchfinder64_iOS11.cpp \
                                                 kernelpatchfinder64_iOS12.cpp \
                                                 kernelpatchfinder64_iOS13.cpp \
                                                 kernelpatchfinder64_iOS15.cpp \

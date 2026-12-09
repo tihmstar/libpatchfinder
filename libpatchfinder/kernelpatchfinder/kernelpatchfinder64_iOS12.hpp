@@ -9,13 +9,13 @@
 #ifndef kernelpatchfinder64_iOS12_hpp
 #define kernelpatchfinder64_iOS12_hpp
 
-#include "kernelpatchfinder64_iOS9.hpp"
+#include "kernelpatchfinder64_iOS11.hpp"
 
 namespace tihmstar {
 namespace patchfinder {
-    class kernelpatchfinder64_iOS12 : public kernelpatchfinder64_iOS9{
+    class kernelpatchfinder64_iOS12 : public kernelpatchfinder64_iOS11{
     public:
-        using kernelpatchfinder64_iOS9::kernelpatchfinder64_iOS9;
+        using kernelpatchfinder64_iOS11::kernelpatchfinder64_iOS11;
         
         /*
             Provides a set patches to disable codesignature checks

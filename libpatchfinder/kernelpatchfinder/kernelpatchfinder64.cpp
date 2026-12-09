@@ -11,6 +11,8 @@
 #include "kernelpatchfinder64_base.hpp"
 #include "kernelpatchfinder64_iOS8.hpp"
 #include "kernelpatchfinder64_iOS9.hpp"
+#include "kernelpatchfinder64_iOS10.hpp"
+#include "kernelpatchfinder64_iOS11.hpp"
 #include "kernelpatchfinder64_iOS12.hpp"
 #include "kernelpatchfinder64_iOS13.hpp"
 #include "kernelpatchfinder64_iOS15.hpp"
@@ -57,6 +59,12 @@ kernelpatchfinder64 *kernelpatchfinder64::make_kernelpatchfinder64(machopatchfin
     }else if (vers > 4900) {
         info("Detected iOS 12 kernel");
         return new kernelpatchfinder64_iOS12(std::move(helper));
+    }else if (vers > 4300) {
+        info("Detected iOS 11 kernel");
+        return new kernelpatchfinder64_iOS11(std::move(helper));
+    }else if (vers > 3700) {
+        info("Detected iOS 10 kernel");
+        return new kernelpatchfinder64_iOS10(std::move(helper));
     }else if (vers > 3200) {
         info("Detected iOS 9 kernel");
         return new kernelpatchfinder64_iOS9(std::move(helper));
