@@ -27,6 +27,8 @@ namespace patchfinder {
         virtual std::vector<patch> get_sandbox_patch() override;
         
         virtual std::vector<patch> get_no_nonce_entanglement_patch() override;
+
+        virtual std::vector<patch> get_always_get_task_allow_patch() override;
     };
 }
 }

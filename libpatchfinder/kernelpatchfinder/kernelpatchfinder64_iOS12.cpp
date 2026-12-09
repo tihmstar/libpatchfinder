@@ -277,3 +277,72 @@ std::vector<patch> kernelpatchfinder64_iOS12::get_no_nonce_entanglement_patch(){
 
     RETCACHEPATCHES;
 }
+
+std::vector<patch> kernelpatchfinder64_iOS12::get_always_get_task_allow_patch(){
+    UNCACHEPATCHES;
+    
+    patchfinder64::loc_t str = findstr("AMFI: <key><%s> not found\n", true);
+    debug("str=0x%016llx",str);
+    
+    patchfinder64::loc_t ref = find_literal_ref(str);
+    debug("ref=0x%016llx",ref);
+    
+    patchfinder64::loc_t bof = find_bof(ref);
+    debug("bof=0x%016llx",bof);
+
+    patchfinder64::loc_t f_strcmp = find_sym("_strcmp");
+    debug("f_strcmp=0x%016llx",f_strcmp);
+
+    patchfinder64::loc_t str_get_task_allow = findstr("get-task-allow", true);
+    debug("str_get_task_allow=0x%016llx",str_get_task_allow);
+    
+    /*
+        Note: If we use 15, the slot may fall into corecrypto which causes FIPS to fail
+        so we allocate extra to hopefully get a "safer" spot
+     */
+    uint32_t shellcode_insn_cnt = 20; //commitment
+    loc_t shellcode = 0;
+    try {
+        shellcode = findnops(shellcode_insn_cnt);
+    } catch (...) {
+        shellcode = findnops(shellcode_insn_cnt, true, 0x00000000);
+    }
+    debug("shellcode=0x%016llx",shellcode);
+
+    pushINSN(insn::new_immediate_b(bof, shellcode));
+
+
+    int caseMatch = 12; //commitment
+
+#define cPC (shellcode+(insnNum++)*4)
+    int insnNum = 0;
+
+    pushINSN(insn::new_immediate_sub(cPC, 0x10, 31, 31));
+    pushINSN(insn::new_general_stp_offset(cPC, 0x00, 0, 1, 31));
+    pushINSN(insn::new_general_stp_offset(cPC, 0x08, 2, 30, 31));
+    pushINSN(insn::new_general_adrp(cPC, str_get_task_allow & ~0x3fff, 0));
+    pushINSN(insn::new_immediate_add(cPC, str_get_task_allow & 0x3fff, 0, 0));
+    pushINSN(insn::new_immediate_bl(cPC, f_strcmp));
+    pushINSN(insn::new_immediate_add(cPC, 0x10, 31, 31));
+    pushINSN(insn::new_general_ldp_offset(cPC, -0x08, 2, 30, 31));
+    pushINSN(insn::new_immediate_cbz(cPC, (shellcode+(caseMatch)*4), 0));
+    pushINSN(insn::new_general_ldp_offset(cPC, -0x10, 0, 1, 31));
+    //not get-task-allow
+    {
+        uint32_t origInsn = _vmem->deref(bof);
+        patches.push_back({
+            cPC,
+            &origInsn,
+            sizeof(origInsn),
+        });
+    }
+    pushINSN(insn::new_immediate_b(cPC, bof+4));
+    assure(insnNum == caseMatch);
+    //is get-task-allow
+    pushINSN(insn::new_immediate_movz(cPC, 1, 1, 0));
+    pushINSN(insn::new_immediate_strb_unsigned(cPC, 0, 2, 1));
+    pushINSN(insn::new_general_ret(cPC));
+#undef cPC
+
+    RETCACHEPATCHES;
+}
